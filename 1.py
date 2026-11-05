@@ -107,3 +107,7 @@ if __name__ == "__main__":
     print("Sale successful:", sale_success)
     print("Remaining stock:", inventory.search_product("SKU-101")["stock"])
     print("Transactions:", inventory.transaction_history)
+
+    '''
+    VRS
+    '''
